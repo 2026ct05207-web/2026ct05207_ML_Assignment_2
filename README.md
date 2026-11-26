@@ -68,6 +68,13 @@ The models were evaluated using:
 | Naive Bayes | 0.8290 | 0.9471 | 0.7143 | 0.9524 | 0.8163 | 0.6864 |
 | Random Forest | 0.9454 | 0.9896 | 0.9367 | 0.9256 | 0.9311 | 0.8859 |
 
+GRAPHS:
+
+<img width="1017" height="500" alt="image" src="https://github.com/user-attachments/assets/820efd1c-11ef-439f-928a-a6824a5275c4" />
+
+<img width="776" height="410" alt="image" src="https://github.com/user-attachments/assets/19a48caa-86ca-404c-a256-67d9ff0a278e" />
+
+
 ## 7. Model Observations
 
 ### Logistic Regression
