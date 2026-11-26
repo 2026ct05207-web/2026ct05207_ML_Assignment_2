@@ -111,7 +111,7 @@ The repository contains:
 
 GitHub repository link:
 
-[Add your GitHub repository link here]
+[GitHub Repository](https://github.com/2026ct05207-web/2026ct05207_ML_Assignment_2)
 
 ## 11. Graphs
 
